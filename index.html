@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"> <!--es para q la pagina sea en español-->
+<head>
+    <meta charset="UTF-8"> <!--es para q se pueda colocar caracteres especiales-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de usuario</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <!-- Header  -->
+    <div class="bg-blue-900 p-4 text-white"> <!--bg es para el fondo, p es para el padding, text es para el color del texto-->
+        <div class="mx-auto container flex justify-between items-center"> <!-- between separa los textos por espacios iguales-->
+                <div class="text-2xl font-extrabold">PYTHON SHEET</div>
+                <div class="flex gap-8 font-semibold">
+                    <a href="#inicio" class="hover:text-blue-300">Inicio</a>
+                    <a href="#funciones" class="hover:text-blue-300">Funciones</a>
+                    <a href="#uso" class="hover:text-blue-300">Uso</a>
+                    <a href="#demostracion" class="hover:text-blue-300">Demostración</a>
+                </div>
+        </div>
+    </div>
+    <!-- Hero Section -->
+    <section id="inicio" class="min-h-[calc(100vh-68px)] flex flex-col justify-center items-center text-center px-6">
+    
+        <h1 class="text-[45px] font-bold mb-5 leading-tight">
+            <span class="text-blue-600">Manual de usuario</span></br>
+            Hoja de calculo en python
+        </h1>
+        <p class="max-w-2xl text-lg text-gray-600 mb-8">
+            Este manual explica el funcionamiento de la hoja de cálculo desarrollada en Python.
+            Aquí podrás conocer sus funciones principales, cómo utilizarla y cómo interactuar
+            con la consola paso a paso.
+        </p>  
+    </section>
+
+    <!-- INFORMACIÓN GENERAL -->
+    <section class="container mx-auto py-16 px-6">
+
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+
+            <h2 class="text-3xl font-bold mb-6 text-blue-700">
+                ¿Qué hace este programa?
+            </h2>
+
+            <p class="text-lg leading-relaxed mb-4">
+                La hoja de cálculo en Python permite realizar operaciones matemáticas,
+                almacenar datos y ejecutar diferentes funciones desde la consola.
+            </p>
+
+            <p class="text-lg leading-relaxed">
+                El sistema fue desarrollado para facilitar cálculos automáticos y mejorar
+                la organización de información mediante comandos simples.
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
+</div>
+    <!-- Function Section -->
+ <section id="funciones" class="container mx-auto py-10 px-6">
+
+        <h2 class="text-4xl font-bold text-center mb-12 text-blue-700">
+            Funciones principales
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+
+<!-- CARD 1 -->
+     <div class="bg-white rounded-2xl shadow-lg p-6 hover:scale-105 duration-300">
+        <h3 class="text-2xl font-bold mb-4 text-blue-600">
+            Operaciones Matemáticas
+        </h3>
+
+        <p>
+        El programa puede realizar suma (+), restas (-), multiplicaciones (*),
+                    divisiones (/), calculos de raíces cuadradas (sqrt), potencias (pow) y concatenar cadenas de texto (concat).
+        </p>
+    </div>
+
+ <!-- CARD 2 -->
+            <div class="bg-white rounded-2xl shadow-lg p-6 hover:scale-105 duration-300">
+                <h3 class="text-2xl font-bold mb-4 text-blue-600">
+                    Gestión de Datos
+                </h3>
+
+                <p>
+                    Permite guardar y organizar información ingresada por el usuario.
+                </p>
+            </div>
+ <!-- CARD 3 -->
+            <div class="bg-white rounded-2xl shadow-lg p-6 hover:scale-105 duration-300">
+                <h3 class="text-2xl font-bold mb-4 text-blue-600">
+                    Interacción en Consola
+                </h3>
+
+                <p>
+                    El usuario puede escribir comandos y visualizar resultados
+                    directamente en la terminal.
+                </p>
+            </div>
+
+    <!-- PASOS DE USO -->
+    <section id="uso" class="container mx-auto py-16 px-6">
+
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+
+            <h2 class="text-4xl font-bold mb-8 text-blue-700 text-center">
+                ¿Cómo utilizar el programa?
+            </h2>
+
+            <div class="space-y-8">
+ <!-- PASO 1 -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-2">
+                        Paso 1: Ejecutar el programa
+                    </h3>
+
+                    <p class="text-lg text-gray-700">
+                        Abrir la terminal y ejecutar el archivo Python.
+                    </p>
+                </div>
+                <!-- PASO 2 -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-2">
+                        Paso 2: Ingresar datos
+                    </h3>
+
+                    <p class="text-lg text-gray-700">
+                        El usuario debe escribir la información solicitada por el sistema.
+                    </p>
+                </div>
+                <!-- PASO 3 -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-2">
+                        Paso 3: Obtener resultados
+                    </h3>
+
+                    <p class="text-lg text-gray-700">
+                        El programa procesará automáticamente los datos y mostrará
+                        el resultado en pantalla.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VIDEO -->
+    <section id="demostracion" class="container mx-auto py-10 px-6 text-center">
+
+        <h2 class="text-4xl font-bold mb-8 text-blue-700">
+            Demostración del sistema
+        </h2>
+
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+            <video controls class="w-full rounded-xl">
+                <source src="Ejemplo de uso.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-900 text-white text-center p-6 mt-10">
+        <p>
+            Manual de usuario - Hoja de cálculo en Python
+        </p>
+    </footer>
+
+</body>
+</html>
